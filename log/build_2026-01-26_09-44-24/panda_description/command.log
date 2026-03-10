@@ -1,0 +1,4 @@
+Invoking command in '/home/minis/panda_humble/build/panda_description': /usr/bin/cmake --build /home/minis/panda_humble/build/panda_description -- -j16 -l16
+Invoked command in '/home/minis/panda_humble/build/panda_description' returned '0': /usr/bin/cmake --build /home/minis/panda_humble/build/panda_description -- -j16 -l16
+Invoking command in '/home/minis/panda_humble/build/panda_description': /usr/bin/cmake --install /home/minis/panda_humble/build/panda_description
+Invoked command in '/home/minis/panda_humble/build/panda_description' returned '0': /usr/bin/cmake --install /home/minis/panda_humble/build/panda_description

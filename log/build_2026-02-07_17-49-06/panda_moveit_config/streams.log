@@ -1,0 +1,52 @@
+[0.010s] Invoking command in '/home/minis/panda_humble/build/panda_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit_config -- -j16 -l16
+[0.044s] Invoked command in '/home/minis/panda_humble/build/panda_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit_config -- -j16 -l16
+[0.045s] Invoking command in '/home/minis/panda_humble/build/panda_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit_config
+[0.052s] -- Install configuration: ""
+[0.052s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config
+[0.052s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda_hand.gazebo_ros2_control.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda_ros2_control.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/gripper_moveit_controllers.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/sensors_kinect_pointcloud.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/motion_planning.rviz
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/trajopt_planning.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/sensors_kinect_depthmap.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/pilz_cartesian_limits.yaml
+[0.053s] -- Installing: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda.urdf.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/ros2_controllers.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/lerp_planning.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda.srdf
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/joint_limits.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/ompl_planning.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda_arm.srdf.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/kinematics.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda_arm.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/chomp_planning.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/hand.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda_arm_hand.srdf.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/controller_setting.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/moveit_controllers.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/initial_positions.yaml
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/config/panda.gazebo_ros2_control.xacro
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/include
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/include/panda_moveit
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/launch
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/launch/moveit.rviz
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/launch/panda_moveit.launch.py
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/src
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/lib/panda_moveit_config/arm_control_from_UI.py
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/ament_index/resource_index/package_run_dependencies/panda_moveit_config
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/ament_index/resource_index/parent_prefix_path/panda_moveit_config
+[0.053s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/environment/ament_prefix_path.sh
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/environment/ament_prefix_path.dsv
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/environment/path.sh
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/environment/path.dsv
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/local_setup.bash
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/local_setup.sh
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/local_setup.zsh
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/local_setup.dsv
+[0.054s] -- Installing: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/package.dsv
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/ament_index/resource_index/packages/panda_moveit_config
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/cmake/panda_moveit_configConfig.cmake
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/cmake/panda_moveit_configConfig-version.cmake
+[0.054s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit_config/share/panda_moveit_config/package.xml
+[0.071s] Invoked command in '/home/minis/panda_humble/build/panda_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit_config

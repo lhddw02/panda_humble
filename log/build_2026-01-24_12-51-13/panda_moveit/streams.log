@@ -1,0 +1,42 @@
+[0.009s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/minis/panda_humble/src/panda_moveit -DCMAKE_INSTALL_PREFIX=/home/minis/panda_humble/install/panda_moveit
+[0.063s] -- The C compiler identification is GNU 11.4.0
+[0.099s] -- The CXX compiler identification is GNU 11.4.0
+[0.104s] -- Detecting C compiler ABI info
+[0.152s] -- Detecting C compiler ABI info - done
+[0.156s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.156s] -- Detecting C compile features
+[0.156s] -- Detecting C compile features - done
+[0.158s] -- Detecting CXX compiler ABI info
+[0.213s] -- Detecting CXX compiler ABI info - done
+[0.217s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.217s] -- Detecting CXX compile features
+[0.217s] -- Detecting CXX compile features - done
+[0.219s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.309s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.368s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.414s] -- Added test 'lint_cmake' to check CMake code style
+[0.415s] -- Added test 'xmllint' to check XML markup files
+[0.415s] -- Configuring done
+[0.417s] -- Generating done
+[0.420s] -- Build files have been written to: /home/minis/panda_humble/build/panda_moveit
+[0.424s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/minis/panda_humble/src/panda_moveit -DCMAKE_INSTALL_PREFIX=/home/minis/panda_humble/install/panda_moveit
+[0.425s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[0.455s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[0.455s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit
+[0.461s] -- Install configuration: ""
+[0.461s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/package_run_dependencies/panda_moveit
+[0.461s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/parent_prefix_path/panda_moveit
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/ament_prefix_path.sh
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/ament_prefix_path.dsv
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/path.sh
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/path.dsv
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.bash
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.sh
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.zsh
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.dsv
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/package.dsv
+[0.462s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/packages/panda_moveit
+[0.463s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/cmake/panda_moveitConfig.cmake
+[0.463s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/cmake/panda_moveitConfig-version.cmake
+[0.463s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/package.xml
+[0.473s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit

@@ -1,0 +1,128 @@
+[0.009s] Invoking command in '/home/minis/panda_humble/build/panda_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_gazebo -- -j16 -l16
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.098s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.099s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[0.123s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.126s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.132s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.139s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.149s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.183s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.184s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.184s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.210s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.212s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.283s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.303s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.333s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.339s] -- Looking for pthread.h
+[0.396s] -- Looking for pthread.h - found
+[0.396s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.454s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.455s] -- Found Threads: TRUE  
+[0.567s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.578s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[0.578s] -- Checking for module 'bullet>=2.82'
+[0.589s] --   Found bullet, version 3.05
+[0.682s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[0.727s] -- Found assimp: /usr/include (found version "5.2.0") 
+[0.739s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.760s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[0.776s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.780s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.787s] -- Searching for dependencies of ignition-math6
+[0.788s] -- Looking for OGRE...
+[0.788s] -- OGRE_PREFIX_WATCH changed.
+[0.793s] -- Checking for module 'OGRE'
+[0.805s] --   Found OGRE, version 1.9.0
+[0.836s] -- Found Ogre Ghadamon (1.9.0)
+[0.840s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.846s] -- Looking for OGRE_Paging...
+[0.850s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.850s] -- Looking for OGRE_Terrain...
+[0.853s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.853s] -- Looking for OGRE_Property...
+[0.856s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.856s] -- Looking for OGRE_RTShaderSystem...
+[0.858s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.858s] -- Looking for OGRE_Volume...
+[0.861s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.861s] -- Looking for OGRE_Overlay...
+[0.864s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.927s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.929s] -- Looking for ignition-transport8 -- found version 8.2.1
+[0.929s] -- Searching for dependencies of ignition-transport8
+[0.944s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[0.952s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.958s] -- Checking for module 'libzmq >= 4'
+[0.973s] --   Found libzmq , version 4.3.4
+[1.006s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.011s] -- Checking for module 'uuid'
+[1.022s] --   Found uuid, version 2.37.2
+[1.054s] -- Found UUID: TRUE  
+[1.055s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.056s] -- Searching for dependencies of ignition-msgs5
+[1.070s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.074s] -- Checking for module 'tinyxml2'
+[1.085s] --   Found tinyxml2, version 9.0.0
+[1.118s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.120s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.120s] -- Searching for dependencies of ignition-common3
+[1.121s] -- Looking for dlfcn.h - found
+[1.121s] -- Looking for libdl - found
+[1.122s] -- Found DL: TRUE  
+[1.131s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[1.132s] -- Searching for <ignition-common3> component [graphics]
+[1.134s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.134s] -- Searching for dependencies of ignition-common3-graphics
+[1.134s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.137s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.137s] -- Searching for dependencies of ignition-fuel_tools4
+[1.208s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.215s] -- Checking for module 'jsoncpp'
+[1.226s] --   Found jsoncpp, version 1.9.5
+[1.257s] -- Found JSONCPP: TRUE  
+[1.261s] -- Checking for module 'libzip'
+[1.272s] --   Found libzip, version 1.7.3
+[1.302s] -- Found ZIP: TRUE  
+[1.302s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.303s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.303s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.306s] -- Gazebo version: 11.10
+[1.307s] -- Checking for module 'tbb'
+[1.318s] --   Found tbb, version 2021.5.0
+[1.350s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[1.351s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.388s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.388s] -- Added test 'lint_cmake' to check CMake code style
+[1.388s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.388s] -- Added test 'xmllint' to check XML markup files
+[1.389s] -- Configuring done
+[1.393s] -- Generating done
+[1.395s] -- Build files have been written to: /home/minis/panda_humble/build/panda_gazebo
+[1.420s] Invoked command in '/home/minis/panda_humble/build/panda_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_gazebo -- -j16 -l16
+[1.421s] Invoking command in '/home/minis/panda_humble/build/panda_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_gazebo
+[1.426s] -- Install configuration: ""
+[1.426s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/config
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/config/ros2_controllers.yaml
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/include
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/include/panda_gazebo
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/launch
+[1.427s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/launch/panda_gazebo.launch.py
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/src
+[1.427s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/package_run_dependencies/panda_gazebo
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/parent_prefix_path/panda_gazebo
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/ament_prefix_path.sh
+[1.427s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/ament_prefix_path.dsv
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/path.sh
+[1.427s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/path.dsv
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.bash
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.sh
+[1.427s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.zsh
+[1.428s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.dsv
+[1.428s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/package.dsv
+[1.428s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/packages/panda_gazebo
+[1.428s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/cmake/panda_gazeboConfig.cmake
+[1.428s] -- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/cmake/panda_gazeboConfig-version.cmake
+[1.428s] -- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/package.xml
+[1.430s] Invoked command in '/home/minis/panda_humble/build/panda_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_gazebo

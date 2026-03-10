@@ -1,0 +1,19 @@
+-- Install configuration: ""
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/moveit.rviz
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.urdf.xacro
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/pilz_cartesian_limits.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.srdf
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ros2_controllers.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ros2_controllers_dual.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/joint_limits.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/kinematics.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.ros2_control.xacro
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/moveit_controllers.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/sensors_3d.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/initial_positions.yaml
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include/panda_moveit
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch/panda_moveit.launch.py
+-- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/src

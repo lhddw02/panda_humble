@@ -1,0 +1,29 @@
+[0.032s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[0.063s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[0.064s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit
+[0.070s] -- Install configuration: ""
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/moveit.rviz
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.urdf.xacro
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/pilz_cartesian_limits.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.srdf
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ros2_controllers.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ros2_controllers_dual.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/joint_limits.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/kinematics.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/piper.ros2_control.xacro
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/moveit_controllers.yaml
+[0.071s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/sensors_3d.yaml
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/initial_positions.yaml
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include/panda_moveit
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch/panda_moveit.launch.py
+[0.072s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/src
+[0.072s] [31mCMake Error at cmake_install.cmake:46 (file):
+[0.072s]   file INSTALL cannot find
+[0.072s]   "/home/minis/panda_humble/src/panda_moveit/worlds": No such file or
+[0.072s]   directory.
+[0.072s] 
+[0.072s] [0m
+[0.073s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit

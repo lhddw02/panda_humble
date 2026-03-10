@@ -1,0 +1,32 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/minis/panda_humble/build/panda_gazebo
+-- Install configuration: ""
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/config
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/config/ros2_controllers.yaml
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/include
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/include/panda_gazebo
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/launch
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/launch/panda_gazebo.launch.py
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/src
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/package_run_dependencies/panda_gazebo
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/parent_prefix_path/panda_gazebo
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/ament_prefix_path.sh
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/path.sh
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/environment/path.dsv
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.bash
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.sh
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.zsh
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/local_setup.dsv
+-- Installing: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/package.dsv
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/ament_index/resource_index/packages/panda_gazebo
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/cmake/panda_gazeboConfig.cmake
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/cmake/panda_gazeboConfig-version.cmake
+-- Up-to-date: /home/minis/panda_humble/install/panda_gazebo/share/panda_gazebo/package.xml

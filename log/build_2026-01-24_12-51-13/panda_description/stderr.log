@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/home/minis/panda_humble/src/panda_description/mujoco_model": No such file
+  or directory.
+
+[0m

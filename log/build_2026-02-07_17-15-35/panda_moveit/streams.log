@@ -1,0 +1,123 @@
+[0.013s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[0.035s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.124s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.124s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[0.154s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.157s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.164s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.173s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.184s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.222s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.223s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.257s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.258s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.346s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.498s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.531s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.561s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.564s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.570s] -- Searching for dependencies of ignition-math6
+[0.573s] -- Looking for OGRE...
+[0.578s] -- Found Ogre Ghadamon (1.9.0)
+[0.578s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.585s] -- Looking for OGRE_Paging...
+[0.585s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.585s] -- Looking for OGRE_Terrain...
+[0.585s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.585s] -- Looking for OGRE_Property...
+[0.585s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.585s] -- Looking for OGRE_RTShaderSystem...
+[0.585s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.585s] -- Looking for OGRE_Volume...
+[0.585s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.585s] -- Looking for OGRE_Overlay...
+[0.586s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.646s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.646s] -- Looking for ignition-transport8 -- found version 8.2.1
+[0.647s] -- Searching for dependencies of ignition-transport8
+[0.660s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[0.668s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.673s] -- Checking for module 'libzmq >= 4'
+[0.687s] --   Found libzmq , version 4.3.4
+[0.725s] -- Checking for module 'uuid'
+[0.736s] --   Found uuid, version 2.37.2
+[0.763s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.763s] -- Searching for dependencies of ignition-msgs5
+[0.776s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.781s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.781s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.781s] -- Searching for dependencies of ignition-common3
+[0.781s] -- Looking for dlfcn.h - found
+[0.781s] -- Looking for libdl - found
+[0.791s] -- Searching for <ignition-common3> component [graphics]
+[0.792s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[0.793s] -- Searching for dependencies of ignition-common3-graphics
+[0.793s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.795s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[0.795s] -- Searching for dependencies of ignition-fuel_tools4
+[0.831s] -- Checking for module 'jsoncpp'
+[0.841s] --   Found jsoncpp, version 1.9.5
+[0.874s] -- Checking for module 'libzip'
+[0.883s] --   Found libzip, version 1.7.3
+[0.909s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.909s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.910s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.913s] -- Gazebo version: 11.10
+[0.914s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.914s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.979s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.979s] -- Added test 'lint_cmake' to check CMake code style
+[0.979s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.981s] -- Added test 'xmllint' to check XML markup files
+[0.982s] -- Configuring done
+[0.989s] -- Generating done
+[0.992s] -- Build files have been written to: /home/minis/panda_humble/build/panda_moveit
+[1.018s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/minis/panda_humble/build/panda_moveit -- -j16 -l16
+[1.019s] Invoking command in '/home/minis/panda_humble/build/panda_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit
+[1.027s] -- Install configuration: ""
+[1.027s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config
+[1.027s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda_hand.gazebo_ros2_control.xacro
+[1.027s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/gripper_moveit_controllers.yaml
+[1.027s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/sensors_kinect_pointcloud.yaml
+[1.028s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/motion_planning.rviz
+[1.028s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/trajopt_planning.yaml
+[1.028s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/sensors_kinect_depthmap.yaml
+[1.029s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/pilz_cartesian_limits.yaml
+[1.029s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda.urdf.xacro
+[1.029s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ros2_controllers.yaml
+[1.029s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/lerp_planning.yaml
+[1.030s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda.srdf
+[1.030s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/joint_limits.yaml
+[1.030s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/ompl_planning.yaml
+[1.031s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda_arm.srdf.xacro
+[1.031s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/kinematics.yaml
+[1.032s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda_arm.xacro
+[1.032s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/chomp_planning.yaml
+[1.032s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/hand.xacro
+[1.033s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda_arm_hand.srdf.xacro
+[1.033s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/controller_setting.yaml
+[1.033s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/moveit_controllers.yaml
+[1.034s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/initial_positions.yaml
+[1.034s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/config/panda.gazebo_ros2_control.xacro
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/include/panda_moveit
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch
+[1.035s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/launch/panda_moveit.launch.py
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/src
+[1.035s] -- Installing: /home/minis/panda_humble/install/panda_moveit/lib/panda_moveit/arm_control_from_UI.py
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/package_run_dependencies/panda_moveit
+[1.035s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/parent_prefix_path/panda_moveit
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/ament_prefix_path.sh
+[1.035s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/ament_prefix_path.dsv
+[1.035s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/path.sh
+[1.035s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/environment/path.dsv
+[1.036s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.bash
+[1.036s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.sh
+[1.036s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.zsh
+[1.037s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/local_setup.dsv
+[1.037s] -- Installing: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/package.dsv
+[1.037s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/ament_index/resource_index/packages/panda_moveit
+[1.037s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/cmake/panda_moveitConfig.cmake
+[1.037s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/cmake/panda_moveitConfig-version.cmake
+[1.037s] -- Up-to-date: /home/minis/panda_humble/install/panda_moveit/share/panda_moveit/package.xml
+[1.045s] Invoked command in '/home/minis/panda_humble/build/panda_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/minis/panda_humble/build/panda_moveit

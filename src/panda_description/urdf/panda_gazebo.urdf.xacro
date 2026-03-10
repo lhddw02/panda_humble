@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="panda" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:arg name="initial_positions_file" default="$(find panda_description)/urdf/initial_positions.yaml" />
+  <xacro:arg name="ros2_control_hardware_type" default="gazebo" />
+
+  <xacro:include filename="$(find panda_description)/urdf/panda.xacro" />
+
+  <!-- <xacro:include filename="$(find panda_description)/urdf/panda.ros2_control.xacro" />  -->
+  <!-- Instantiate ROS2 Control -->
+  <!-- <xacro:panda_ros2_control /> -->
+
+  <xacro:include filename="$(find panda_description)/urdf/panda_ros2_control.xacro" />  
+  <xacro:panda_ros2_control initial_positions_file="$(arg initial_positions_file)" ros2_control_hardware_type="$(arg ros2_control_hardware_type)"/>
+
+  <!-- gazebo -->
+  <gazebo>
+    <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+        <parameters> $(find panda_gazebo)/config/ros2_controllers.yaml </parameters>
+        <robot_param_node>robot_state_publisher</robot_param_node>
+    </plugin>
+  </gazebo>
+ 
+</robot>
